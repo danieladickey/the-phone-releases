@@ -37,7 +37,7 @@ The Phone writes your calls (who, when, how long, hold, transfers, line problems
 
 ## Live call transcript setup (optional)
 
-It needs Whisper, a free speech-to-text program (about 170 MB, not bundled). One command downloads it, then turn the transcript on in **Settings** > **Claude**:
+It needs Whisper, a free speech-to-text program (about 170 MB, not bundled). One command downloads it, then turn the transcript on in **Settings** > **AI helper**:
 
 ```
 powershell -ExecutionPolicy Bypass -Command "irm https://raw.githubusercontent.com/danieladickey/the-phone-releases/main/install-whisper.ps1 | iex"
