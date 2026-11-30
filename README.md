@@ -32,7 +32,18 @@ The Phone writes your calls (who, when, how long, hold, transfers, line problems
 ## Privacy
 
 - Calls, names, and numbers stay on your PC, in `%LOCALAPPDATA%\ThePhone`. The Phone sends them nowhere. (If you use an AI helper, they go to whoever runs that AI, so use one your work allows.)
-- **Live call transcript** is off by default. When on, it writes text only (no audio is saved) for answered calls with US numbers from states where one person's consent is enough, and deletes it after 60 minutes. Setup (Whisper) is described in Settings > Claude. Check your own rules before using it.
+- **Live call transcript** is off by default. When on, it writes text only (no audio is saved) for answered calls, and deletes it after 60 minutes (adjustable).
+- **Check your employer's rules and the law before turning it on.** Some states require everyone on a call to agree to a recording or transcript. The Phone only transcribes US numbers from one-party-consent states, but an area code is where a number was issued, not where the caller is. This is not legal advice.
+
+## Live call transcript setup (optional)
+
+It needs Whisper, a free speech-to-text program (about 170 MB, not bundled). One command downloads it, then turn the transcript on in **Settings** > **Claude**:
+
+```
+powershell -ExecutionPolicy Bypass -Command "irm https://raw.githubusercontent.com/danieladickey/the-phone-releases/main/install-whisper.ps1 | iex"
+```
+
+It's safe to run again. The script is [install-whisper.ps1](install-whisper.ps1), so you can read it first. It gets [whisper.cpp](https://github.com/ggml-org/whisper.cpp) (MIT license) and its model from Hugging Face.
 
 ## Trouble?
 
