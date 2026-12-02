@@ -79,6 +79,20 @@ Then run the script (Linux):
 curl -fsSL https://raw.githubusercontent.com/danieladickey/violet-dial/main/install-whisper.sh | bash
 ```
 
+**Better for accents** (for example Indian or Spanish accents; about 190 MB, a little slower). Easiest: in **Settings** > **AI helper**, pick **Better for accents**, click **Install Whisper**, then **Save**. Or paste one line, then pick **Better for accents** in Settings:
+
+**Windows only** (PowerShell):
+
+```
+$env:WHISPER_MODEL='better'; irm https://raw.githubusercontent.com/danieladickey/violet-dial/main/install-whisper.ps1 | iex
+```
+
+**Linux only**:
+
+```
+curl -fsSL https://raw.githubusercontent.com/danieladickey/violet-dial/main/install-whisper.sh | WHISPER_MODEL=better bash
+```
+
 The scripts: [install-whisper.ps1](install-whisper.ps1), [install-whisper.sh](install-whisper.sh).
 
 ## Step 6 (optional): Use it with an AI helper
