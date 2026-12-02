@@ -59,19 +59,21 @@ sudo apt install playerctl pulseaudio-utils
 
 Read [Privacy](#privacy) first: it's off until you turn it on. It needs Whisper, a free speech-to-text program (about 160 MB, not bundled). Open **Settings** > **AI helper** and click **Install Whisper**; it downloads and checks everything. On Linux it builds Whisper first (a few minutes), so run `sudo apt install build-essential cmake curl` once before clicking. Pick **Better for accents** there if callers are hard to understand, and use **My words** to add names and terms it should expect. It uses [whisper.cpp](https://github.com/ggml-org/whisper.cpp) (MIT license) and its English model; it all stays on your computer.
 
-You can also run the script yourself. Windows (PowerShell):
+You can also run the script yourself instead of using the button.
+
+**Windows only** (paste into PowerShell):
 
 ```
 powershell -ExecutionPolicy Bypass -Command "irm https://raw.githubusercontent.com/danieladickey/violet-dial/main/install-whisper.ps1 | iex"
 ```
 
-Linux (builds Whisper in a few minutes; needs this first):
+**Linux only** (builds Whisper in a few minutes). In a terminal, first install what it needs:
 
 ```
 sudo apt install build-essential cmake curl
 ```
 
-Then:
+Then run the script (Linux only; it won't work on Windows):
 
 ```
 curl -fsSL https://raw.githubusercontent.com/danieladickey/violet-dial/main/install-whisper.sh | bash
