@@ -42,9 +42,9 @@ Violet Dial writes your calls (who, when, how long, hold, transfers, line proble
 
 ## Live call transcript setup (optional)
 
-It needs Whisper, a free speech-to-text program (about 170 MB, not bundled). One command sets it up; then turn the transcript on in **Settings** > **AI helper**. It's safe to run again, and you can read the script first. It uses [whisper.cpp](https://github.com/ggml-org/whisper.cpp) (MIT license) and its model from Hugging Face.
+It needs Whisper, a free speech-to-text program (about 160 MB, not bundled). On Windows, open **Settings** > **AI helper** and click **Install Whisper**; it downloads, checks, and turns the transcript on. It uses [whisper.cpp](https://github.com/ggml-org/whisper.cpp) (MIT license) and its English model; it all stays on your computer.
 
-Windows (PowerShell):
+On Windows you can also run the script yourself (PowerShell):
 
 ```
 powershell -ExecutionPolicy Bypass -Command "irm https://raw.githubusercontent.com/danieladickey/violet-dial/main/install-whisper.ps1 | iex"
