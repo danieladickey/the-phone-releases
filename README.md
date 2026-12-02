@@ -1,6 +1,6 @@
 # Violet Dial
 
-A small desktop window for the RyTel web phone, with real call pop-ups, music that pauses for calls, and files your AI helper can read. For Windows and Linux. Not affiliated with or endorsed by RyTel.
+A small desktop window for the RyTel web phone, with real call pop-ups, music that pauses for calls, and files your AI helper can read. For Windows and Linux. Not affiliated with or endorsed by RyTel. [License](LICENSE.txt).
 
 ## Install on Windows (1 minute)
 
@@ -72,4 +72,4 @@ The scripts: [install-whisper.ps1](install-whisper.ps1), [install-whisper.sh](in
 - **No call pop-ups:** turn off Do not disturb, then (Windows) **Settings** > **Send a test pop-up**.
 - **Turn updates off:** set `"UpdateUrl": "off"` (Windows, `%LOCALAPPDATA%\VioletDial\settings.json`) or `"updateUrl": "off"` (Linux, `~/.config/Violet Dial/settings.json`).
 
-© 2026 Violet Services LLC. See the license in About. The source code isn't published here.
+© 2026 Violet Services LLC. Read the [license](LICENSE.txt) (also in the app: ⋯ menu > About). The source code isn't published here.
