@@ -12,16 +12,9 @@ A small desktop window for the RyTel web phone, with real call pop-ups, music th
 
 Needs Windows 10 or 11 (64-bit). Nothing else to install.
 
-## Install on Linux (2 minutes)
+## Install on Linux
 
-Linux is new (version 2.0.0, a pre-release): it passed its automated tests on Ubuntu 24.04 but hasn't been used on a real call yet. Tell Daniel what breaks.
-
-1. Download **violet-dial-2.0.0-x86_64.AppImage** from the [Linux release](https://github.com/danieladickey/violet-dial/releases/tag/v2.0.0-linux).
-2. Put it somewhere permanent (like `~/Apps/`) and make it runnable: right-click > Properties > **Executable as Program**, or `chmod +x violet-dial-*.AppImage`.
-3. Double-click it (or run it in a terminal). Log in as above. If GNOME asks you to choose a password for a new keyring, that's where Violet Dial stores your saved password, encrypted.
-4. Connect your headset (Settings > Sound).
-
-Needs 64-bit Intel/AMD Linux (tested on Ubuntu 24.04). Optional: `sudo apt install playerctl pulseaudio-utils` (music pause and the speaker/microphone pickers).
+The Linux version is being renamed to Violet Dial, and a new build is coming within a day or two. Check the [releases page](https://github.com/danieladickey/violet-dial/releases) for a release marked "linux".
 
 ## Good to know
 
