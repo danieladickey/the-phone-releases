@@ -72,4 +72,4 @@ The scripts: [install-whisper.ps1](install-whisper.ps1), [install-whisper.sh](in
 - **No call pop-ups:** turn off Do not disturb, then (Windows) **Settings** > **Send a test pop-up**.
 - **Turn updates off:** set `"UpdateUrl": "off"` (Windows, `%LOCALAPPDATA%\VioletDial\settings.json`) or `"updateUrl": "off"` (Linux, `~/.config/Violet Dial/settings.json`).
 
-© 2026 Daniel Dickey. Free to use. The source code isn't published here.
+© 2026 Violet Services LLC. See the license in About. The source code isn't published here.
