@@ -121,6 +121,6 @@ Violet Dial writes your calls (who, when, how long, hold, transfers, line proble
 
 - **Says Unregistered:** connect your headset, close other web phones, then **⋯** > **Refresh**.
 - **No call pop-ups:** turn off Do not disturb, then (Windows) **Settings** > **Send a test pop-up**.
-- **Turn updates off:** set `"UpdateUrl": "off"` (Windows, `%LOCALAPPDATA%\VioletDial\settings.json`) or `"updateUrl": "off"` (Linux, `~/.config/Violet Dial/settings.json`).
+- **A bug, or an idea?** Open an [issue](https://github.com/danieladickey/violet-dial/issues) (needs a free GitHub account), or email danieladickey@gmail.com.
 
 © 2026 Violet Services LLC. Read the [license](LICENSE.txt) (also in the app: ⋯ menu > About). The source code isn't published here.
