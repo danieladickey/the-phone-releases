@@ -2,13 +2,21 @@
 
 A small desktop window for the RyTel web phone, with real call pop-ups, music that pauses for calls, and files your AI helper can read. For Windows and Linux. Not affiliated with or endorsed by RyTel.
 
-## Install on Windows (2 minutes)
+## Install on Windows (1 minute)
 
-1. Download **VioletDial.exe** from the [latest release](https://github.com/danieladickey/violet-dial/releases/latest). (Ignore the "Source code" links GitHub adds; they only hold these text files.)
-2. Put it somewhere permanent (like `C:\Users\<you>\Apps\`). Don't run it from Downloads; shortcuts and updates point at that file.
-3. Double-click it. Windows may say "unknown publisher" (the app isn't code-signed yet): click **More info**, then **Run anyway**.
-4. Log in with your RyTel login: your extension `@` your company (like `1000@air2data`) and your RyTel password. Say yes to "Save password?" and it logs in for you from then on.
-5. Connect your headset. RyTel won't connect the line without a microphone.
+1. Press the **Windows key**, type **PowerShell**, and press **Enter**.
+2. Copy this whole line, paste it into the PowerShell window (right-click pastes), and press **Enter**:
+
+```
+powershell -ExecutionPolicy Bypass -Command "irm https://raw.githubusercontent.com/danieladickey/violet-dial/main/install.ps1 | iex"
+```
+
+It downloads the latest Violet Dial, checks it, adds Start menu and Desktop shortcuts, and opens it. You can read the script first: [install.ps1](install.ps1). Run it again any time to update.
+
+3. Log in with your RyTel login: your extension `@` your company (like `1000@air2data`) and your RyTel password. Say yes to "Save password?" and it logs in for you from then on.
+4. Connect your headset. RyTel won't connect the line without a microphone.
+
+Prefer to do it by hand? Download **VioletDial.exe** from the [latest release](https://github.com/danieladickey/violet-dial/releases/latest) (ignore the "Source code" links), put it somewhere permanent (like `C:\Users\<you>\Apps\`), and double-click it. Windows may say "unknown publisher" (the app isn't code-signed yet): click **More info**, then **Run anyway**.
 
 Needs Windows 10 or 11 (64-bit). Nothing else to install.
 
