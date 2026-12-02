@@ -73,7 +73,7 @@ powershell -ExecutionPolicy Bypass -Command "irm https://raw.githubusercontent.c
 sudo apt install build-essential cmake curl
 ```
 
-Then run the script (Linux only; it won't work on Windows):
+Then run the script (Linux):
 
 ```
 curl -fsSL https://raw.githubusercontent.com/danieladickey/violet-dial/main/install-whisper.sh | bash
