@@ -20,9 +20,16 @@ Prefer to do it by hand? Download **VioletDial.exe** from the [latest release](h
 
 Needs Windows 10 or 11 (64-bit). Nothing else to install.
 
-## Install on Linux
+## Install on Linux (2 minutes)
 
-The Linux version is being renamed to Violet Dial, and a new build is coming within a day or two. Check the [releases page](https://github.com/danieladickey/violet-dial/releases) for a release marked "linux".
+Linux has the same features and version number as Windows, and both come out together. It passed its automated tests on Ubuntu 24.04 but hasn't been used on a real call yet. Tell Daniel what breaks.
+
+1. Download **violet-dial-x.y.z-x86_64.AppImage** from the [latest release](https://github.com/danieladickey/violet-dial/releases/latest).
+2. Put it somewhere permanent (like `~/Apps/`) and make it runnable: right-click > Properties > **Executable as Program**, or `chmod +x violet-dial-*.AppImage`.
+3. Double-click it (or run it in a terminal). Log in as above. If GNOME asks you to choose a password for a new keyring, that's where Violet Dial stores your saved password, encrypted.
+4. Connect your headset (Settings > Sound).
+
+Needs 64-bit Intel/AMD Linux (tested on Ubuntu 24.04). Optional: `sudo apt install playerctl pulseaudio-utils` (music pause and the speaker/microphone pickers).
 
 ## Good to know
 
@@ -50,9 +57,9 @@ Violet Dial writes your calls (who, when, how long, hold, transfers, line proble
 
 ## Live call transcript setup (optional)
 
-It needs Whisper, a free speech-to-text program (about 160 MB, not bundled). On Windows, open **Settings** > **AI helper** and click **Install Whisper**; it downloads, checks, and turns the transcript on. Pick **Better for accents** there if callers are hard to understand, and use **My words** to add names and terms it should expect. It uses [whisper.cpp](https://github.com/ggml-org/whisper.cpp) (MIT license) and its English model; it all stays on your computer.
+It needs Whisper, a free speech-to-text program (about 160 MB, not bundled). Open **Settings** > **AI helper** and click **Install Whisper**; it downloads and checks everything. On Linux it builds Whisper first (a few minutes), so run `sudo apt install build-essential cmake curl` once before clicking. Pick **Better for accents** there if callers are hard to understand, and use **My words** to add names and terms it should expect. It uses [whisper.cpp](https://github.com/ggml-org/whisper.cpp) (MIT license) and its English model; it all stays on your computer.
 
-On Windows you can also run the script yourself (PowerShell):
+You can also run the script yourself. Windows (PowerShell):
 
 ```
 powershell -ExecutionPolicy Bypass -Command "irm https://raw.githubusercontent.com/danieladickey/violet-dial/main/install-whisper.ps1 | iex"
